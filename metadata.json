@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Maker",
+  "description": "Create cinematic videos from text prompts using Gemini and JSON2Video AI synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
